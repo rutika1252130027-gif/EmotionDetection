@@ -1,4 +1,4 @@
-# Emotion Detection Web Application
+# Final Project: Emotion Detection Web Application
 
 An AI-based web application built with **Python**, **Flask**, and **IBM Watson NLP library** that analyzes customer feedback and text statements to determine emotion scores and identify the dominant emotion.
 
